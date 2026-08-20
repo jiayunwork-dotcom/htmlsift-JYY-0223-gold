@@ -201,6 +201,7 @@ var HiddenTags = map[string]bool{
 var classAccum = map[string]bool{}
 
 func accumulateClasses(n *html.Node) {
+	classAccum = map[string]bool{}
 	for _, a := range n.Attr {
 		if a.Key == "class" {
 			for _, c := range strings.Fields(a.Val) {
